@@ -1,0 +1,24 @@
+{
+  "data_sources": {
+    "sales_data": "../datasets/sales_data.csv",
+    "historical_sales": "../datasets/historical_sales.csv"
+  },
+  "output_paths": {
+    "reports": "../reports/",
+    "visualizations": "../visualizations/"
+  },
+  "schedule": {
+    "daily_report_time": "06:00",
+    "forecast_update_time": "07:00"
+  },
+  "alerts": {
+    "revenue_threshold": 500,
+    "satisfaction_threshold": 3.5
+  },
+  "email": {
+    "enabled": false,
+    "recipients": [
+      "maya@codetacos.com"
+    ]
+  }
+}

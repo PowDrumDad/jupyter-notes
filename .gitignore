@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Generated files
+logs/
+reports/
+
+# OS-specific files
+.DS_Store
