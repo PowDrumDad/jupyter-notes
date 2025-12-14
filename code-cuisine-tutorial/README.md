@@ -55,12 +55,23 @@ code-cuisine-tutorial/
 └── README.md          # This file
 ```
 
-### 🚀 Getting Started
+### 🚀 Getting Started (Recommended)
 
-1. **Clone or download this repository**
-2. **Install Python and Jupyter** (Anaconda recommended)
-3. **Install required packages**: `pip install -r requirements.txt`
-4. **Start with Episode 1**: Open `episodes/01_mayas_digital_kitchen_setup.ipynb`
+The easiest way to run the tutorial is to use the launcher script. This will open each episode as a clean, interactive web application without showing the code.
+
+1.  Navigate to the `Jupyter-note` directory in your terminal.
+2.  Run the launcher script by typing: `.\launch_tutorial.bat`
+3.  When prompted, enter the episode number you want to start (e.g., `1`).
+4.  Your web browser will open with the interactive tutorial.
+
+### 👩‍💻 For Developers (Advanced)
+
+If you want to see and edit the code inside the Jupyter Notebooks:
+
+1.  **Clone or download this repository**
+2.  **Install Python and Jupyter** (Anaconda recommended)
+3.  **Install required packages**: `pip install -r requirements.txt`
+4.  **Start with Episode 1**: Open `episodes/01_mayas_digital_kitchen_setup.ipynb` in Jupyter Lab or VS Code.
 5. **Follow Maya's adventure** through all 10 episodes!
 
 ### 🎯 Learning Objectives
