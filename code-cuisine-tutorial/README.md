@@ -74,6 +74,17 @@ If you want to see and edit the code inside the Jupyter Notebooks:
 4.  **Start with Episode 1**: Open `episodes/01_mayas_digital_kitchen_setup.ipynb` in Jupyter Lab or VS Code.
 5. **Follow Maya's adventure** through all 10 episodes!
 
+### 🤖 Headless (Automated) Execution
+
+For automated execution of the data processing pipeline without the interactive notebook interface, you can use the `headless_runner.py` script. This script is ideal for scheduling regular report generation.
+
+1.  **Ensure your environment is set up** by following the "For Developers (Advanced)" instructions.
+2.  **Run the script from the project root directory (`Jupyter-note`)**:
+    ```bash
+    .\.venv\Scripts\python.exe code-cuisine-tutorial\src\headless_runner.py
+    ```
+3.  The script will run the entire data pipeline and save a new report in the `code-cuisine-tutorial/reports` directory.
+
 ### 🎯 Learning Objectives
 
 By the end of this series, you'll have:
