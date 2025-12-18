@@ -11,7 +11,7 @@ echo ===============================================
 echo.
 
 REM --- Prompt for Episode Number ---
-set /p EPISODE_NUM="Enter the episode number to launch (1-10): "
+set /p EPISODE_NUM="Enter the episode number to launch (1-11): "
 
 REM --- Validate Input ---
 if not defined EPISODE_NUM (
